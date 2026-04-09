@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Antenna/signal icon for NMEA Reader -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M54,40 L54,68 M44,50 C44,44.5 48.5,40 54,40 C59.5,40 64,44.5 64,50 M36,54 C36,44 44,36 54,36 C64,36 72,44 72,54 M28,58 C28,43.6 39.6,32 54,32 C68.4,32 80,43.6 80,58" />
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M52,68 L56,68 L56,76 L52,76 Z" />
+</vector>
